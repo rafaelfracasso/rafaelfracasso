@@ -4,7 +4,7 @@
 
 🇧🇷 Engenheiro de dados em Cuiabá, MT
 
-Nearly 20 years in software, the last 6 in data. Today I work as a data engineering consultant for an agribusiness group (Grupo Locks), where I build its data platform, and as a data engineer at the Court of Justice of Mato Grosso (TJMT), where I build data and AI solutions: lakehouses, ingestion pipelines, governed access and LLM tools that run on top of them.
+Nearly 20 years in software, the last 6 in data. Today I work full-time as a data engineer at the Court of Justice of Mato Grosso (TJMT), building data and AI solutions, and in parallel as an independent consultant for an agribusiness group (Grupo Locks), where I build its data platform. Across both: lakehouses, ingestion pipelines, governed access and LLM tools that run on top of them.
 
 ## Selected work
 
@@ -33,8 +33,8 @@ Nearly 20 years in software, the last 6 in data. Today I work as a data engineer
 
 ## Career
 
-- **Grupo Locks, data engineer (consultant)** (2025–present) · Through Nuvem Tecnologia in 2023–2024; direct since Aug 2025.
-- **TJMT, data engineer** (2025–present) · Data and AI solutions.
+- **TJMT, data engineer** (2025–present, full-time) · Data and AI solutions.
+- **Grupo Locks, data engineer** (2025–present, independent consultant) · Through Nuvem Tecnologia in 2023–2024; direct contract since Aug 2025.
 - **Nuvem Tecnologia** (2020–2024) · Data engineer: AWS data lakes built from scratch, Iceberg lakehouse, NiFi and Airflow pipelines, satellite imagery pipeline with ML models.
 - **TJMT, Data Analytics lead** (2019–2020) · Led the analytics team delivering dashboards in Qlik Sense.
 - **Totem TI, software engineer (consultant)** (2018) · Two-way database sync between an agribusiness group's operations in Brazil and the Netherlands.
